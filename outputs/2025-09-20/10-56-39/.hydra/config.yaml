@@ -1,0 +1,4 @@
+model:
+  algorizhm: logistic
+  patience: 0.0001
+  solver: lbfgs

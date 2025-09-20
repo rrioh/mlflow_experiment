@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/mlflow_experiment/mlruns/296596479184417610/899bc84e657a4f5ba1f2c9fb5dd58628/artifacts
+end_time: 1758365800102
+entry_point_name: ''
+experiment_id: '296596479184417610'
+lifecycle_stage: active
+run_id: 899bc84e657a4f5ba1f2c9fb5dd58628
+run_name: debonair-duck-588
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758365799974
+status: 3
+tags: []
+user_id: root
